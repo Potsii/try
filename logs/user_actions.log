@@ -1,0 +1,127 @@
+2025-08-27 05:29:53 Action: login - User: admin123
+2025-08-27 05:30:10 Action: login - User: admin123
+2025-08-27 05:32:26 Action: login - User: admin123
+2025-08-27 05:33:43 Action: login - User: admin123
+2025-08-27 05:35:26 Action: login - User: admin123
+2025-08-27 05:37:30 Action: login - User: admin123
+2025-08-27 05:37:36 Action: login - User: admin123
+2025-08-27 05:37:55 Action: login - User: admin123
+2025-08-27 05:39:29 Action: login - User: admin123
+2025-08-27 07:26:39 Action: login - User: admin
+2025-08-27 07:26:42 Action: login - User: admin
+2025-08-27 07:26:49 Action: login - User: admin
+2025-08-27 07:27:12 Action: login - User: admin
+2025-08-27 07:27:14 Action: login - User: admin
+2025-08-27 07:34:16 Action: login - User: admin
+2025-08-27 07:35:40 Action: signup - New user: dan23@gmail.com
+2025-08-27 07:35:52 Action: login - User: Dan23
+2025-08-27 08:04:39 Action: login - User: admin
+2025-08-27 08:08:52 Action: login - User: admin
+2025-08-27 08:12:02 Action: update_movie - Movie ID: 1
+2025-08-27 08:12:20 Action: update_movie - Movie ID: 2
+2025-08-27 08:12:29 Action: update_movie - Movie ID: 3
+2025-08-27 08:12:39 Action: update_movie - Movie ID: 4
+2025-08-27 08:12:54 Action: update_movie - Movie ID: 5
+2025-08-27 08:13:06 Action: update_movie - Movie ID: 6
+2025-08-27 08:13:18 Action: update_movie - Movie ID: 9
+2025-08-27 08:13:31 Action: update_movie - Movie ID: 10
+2025-08-27 08:13:43 Action: update_movie - Movie ID: 11
+2025-08-27 08:13:54 Action: update_movie - Movie ID: 12
+2025-08-27 08:15:27 Action: login - User: admin
+2025-08-27 08:15:48 Action: update_movie - Movie ID: 8
+2025-08-27 08:15:59 Action: update_movie - Movie ID: 7
+2025-08-27 08:17:38 Action: login - User: Dan23
+2025-08-27 08:33:46 Action: reserve_seat - Showtime: 6, Seat: 476
+2025-08-27 08:33:56 Action: reserve_seat - Showtime: 6, Seat: 477
+2025-08-27 08:34:06 Action: reserve_seat - Showtime: 6, Seat: 508
+2025-08-27 08:34:15 Action: reserve_seat - Showtime: 6, Seat: 503
+2025-08-27 08:34:20 Action: reserve_seat - Showtime: 6, Seat: 418
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 1
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 17
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 20
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 18
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 27
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 21
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 118
+2025-08-27 08:46:49 Action: reserve_seat - Showtime: 2, Seat: 120
+2025-08-27 08:48:48 Action: cancel_reservation - Reservation: 7
+2025-08-27 09:13:26 Action: reserve_seat - Showtime: 1, Seat: 2
+2025-08-27 09:15:37 Action: signup - New user: mago@gmail.com
+2025-08-27 09:15:47 Action: login - User: mago
+2025-08-27 09:15:54 Action: login - User: mago
+2025-08-27 09:19:04 Action: login - User: admin
+2025-08-27 09:23:00 Action: login - User: Dan23
+2025-08-27 09:28:32 Action: login - User: admin
+2025-08-27 11:31:45 Action: login - User: Dan23
+2025-08-27 11:31:51 Action: login - User: Dan23
+2025-08-27 11:38:51 Action: login - User: admin
+2025-08-27 11:47:42 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:42 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:42 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:42 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:43 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:43 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:44 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:44 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:47:44 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:49:13 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:49:13 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:49:13 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:49:14 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:49:14 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:49:34 Action: error - Action: orderTableData, Error: Unknown column 'c.firstName' in 'field list'
+2025-08-27 11:53:36 Action: login - User: Dan23
+2025-08-27 11:54:38 Action: reserve_seat - Showtime: 3, Seat: 30
+2025-08-27 11:55:04 Action: login - User: admin
+2025-08-27 11:55:27 Action: login - User: admin
+2025-08-27 12:05:55 Action: reserve_seat - Showtime: 8, Seat: 576
+2025-08-27 12:16:21 Action: login - User: Dan23
+2025-08-27 13:05:01 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:06:05 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:06:05 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:06:05 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:06:06 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:06:06 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:06:07 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:06:08 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:08:02 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:08:02 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:08:02 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:08:04 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:08:04 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:08:04 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:08:05 Action: error - Action: adminComingSoonTableData, Error: Invalid use of group function
+2025-08-27 13:24:33 Action: delete_movie - Movie ID: 16
+2025-08-27 13:24:39 Action: delete_movie - Movie ID: 17
+2025-08-27 14:02:26 Action: delete_movie - Movie ID: 15
+2025-08-27 14:02:33 Action: delete_movie - Movie ID: 14
+2025-08-27 20:09:13 Action: login - User: admin
+2025-08-27 20:12:47 Action: login - User: admin123
+2025-08-27 20:13:00 Action: login - User: admin
+2025-08-27 20:13:21 Action: login - User: admin
+2025-08-27 20:19:55 Action: login - User: admin
+2025-08-27 21:26:59 Action: login - User: admin
+2025-08-27 21:27:28 Action: signup - New user: jan@c.com
+2025-08-27 21:27:36 Action: login - User: jan
+2025-08-27 21:28:33 Action: login - User: admin
+2025-08-27 21:28:36 Action: login - User: admin
+2025-08-27 21:41:35 Action: add_movie - Movie: Ave
+2025-08-27 21:42:48 Action: login - User: Dan23
+2025-08-27 21:42:53 Action: login - User: Dan23
+2025-08-27 21:43:13 Action: login - User: jan
+2025-08-27 21:43:31 Action: reserve_seat - Showtime: 2, Seat: 159
+2025-09-01 17:14:23 Action: signup - New user: jan@g.com
+2025-09-01 17:14:32 Action: login - User: jany
+2025-09-03 11:39:43 Action: login - User: jan
+2025-09-03 11:39:43 Action: login - User: jan
+2025-09-03 11:40:15 Action: signup - New user: jannydoe@gmail.com
+2025-09-03 11:40:26 Action: login - User: jan1
+2025-09-03 11:43:00 Action: reserve_seat - Showtime: 2, Seat: 202
+2025-09-03 11:53:10 Action: login - User: jan1
+2025-09-03 12:07:12 Action: reserve_seat - Showtime: 1, Seat: 163
+2025-09-03 12:08:17 Action: cancel_reservation - Reservation: 3
+2025-09-03 12:13:34 Action: reserve_seat - Showtime: 5, Seat: 301
+2025-09-03 12:16:56 Action: cancel_reservation - Reservation: 4
+2025-09-03 12:19:59 Action: reserve_seat - Showtime: 11, Seat: 9
+2025-09-03 12:48:15 Action: login - User: admin
+2025-09-03 12:56:37 Action: login - User: admin

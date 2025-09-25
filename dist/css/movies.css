@@ -1,0 +1,33 @@
+.img-container{
+    background-image: url('../../view/img/movie.png');
+    position: relative;
+    background-size: contain; 
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.marquee-pingpong {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+.marquee-pingpong span {
+    display: inline-block;
+    font-size: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #ffcc00; /* LED yellow */
+    text-shadow: 0 0 10px rgba(255, 204, 0, 0.9);
+
+    /* Ping-pong animation */
+    animation: pingpong 6s ease-in-out infinite alternate;
+}
+
+@keyframes pingpong {
+    0%   { transform: translateX(0%); }
+    100% { transform: translateX(1%); }
+}

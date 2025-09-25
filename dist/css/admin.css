@@ -1,0 +1,12 @@
+ .img-container{
+    background-image: url('../../view/img/adminbg.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.table-responsive{
+    color: white;
+}
+.title{
+    color: white;
+}
